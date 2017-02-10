@@ -1,6 +1,6 @@
-**### Slime Recipe**
+**Slime Recipe**
 
-**## INGREDIENTS**
+**INGREDIENTS**
   **-1/2 cup of glue (4 fluid oz)**
 
   **-1 tsp of Borax**
@@ -13,7 +13,7 @@
 
 Note: More borax will make the slime harder and stretchier and less borax will make it more gooey.
  
-**## HOW TO MAKE**
+**HOW TO MAKE**
  **1. Mix 1 cup of warm water with the borax. Set aside.**
 
  **2. Mix 1/2 cup of glue with 1/2 cup of water. Add food coloring (optional)**
