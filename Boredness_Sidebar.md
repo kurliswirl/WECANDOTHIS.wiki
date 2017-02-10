@@ -1,0 +1,1 @@
+If you want to do something when you are bored, press [here](www.boredbuttom.com)
